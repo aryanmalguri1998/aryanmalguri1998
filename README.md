@@ -1,20 +1,20 @@
 <h1 align="center">Hi 👋, I'm Aryan Malguri</h1>
-<h3 align="center">Master's student in Software Engineering at Penn State University. I'm passionate about full-stack development and competitive coding. I love diving into complex problems and finding elegant, efficient solutions. Whether it's developing a robust backend, crafting a seamless user experience, or competing in coding challenges, I enjoy every aspect of the development process.</h3>
+<h3 align="center">A Software Developer. I'm passionate about full-stack development and competitive coding. I love diving into complex problems and finding elegant, efficient solutions. Whether it's developing a robust backend, crafting a seamless user experience, or competing in coding challenges, I enjoy every aspect of the development process.</h3>
 
 
 
 <img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
 
 
-- 🔭 I’m currently working on **A Fullstack Blog App using MERN stack(mongo, express, react, node)**
+- 🔭 I’m currently diving deep into **High-Level Design (HLD), Low-Level Design (LLD), System Design, and DevOps**.
 
-- 🌱 I’m currently learning **Spring Framework, Kubernetes, Cloud technologies**
+- 🌱 I’m actively applying what I learn by building projects and implementing real-world engineering concepts. I'll be sharing my projects and learnings here on GitHub, so stay tuned! Lots of exciting stuff coming soon!
 
 - 👨‍💻 All of my projects are available at [https://github.com/aryanmalguri1998?tab=repositories](https://github.com/aryanmalguri1998?tab=repositories)
 
-- 💬 Ask me about **Data Structure and Algorithms, System Design, MERN Stack**
+- 💬 Ask me about **Data Structure and Algorithms, System Design, DevOps**
 
-- 📫 How to reach me **abm7104@psu.edu**
+- 📫 How to reach me **aryanmalguri@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
