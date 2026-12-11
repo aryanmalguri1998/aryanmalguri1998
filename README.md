@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Aryan Malguri</h1>
-<h3 align="center">A Software Developer. I'm passionate about full-stack development and competitive coding. I love diving into complex problems and finding elegant, efficient solutions. Whether it's developing a robust backend, crafting a seamless user experience, or competing in coding challenges, I enjoy every aspect of the development process.</h3>
+<h3 align="center">I'm a software developer who enjoys building things, solving challenging problems, and continuously learning. I particularly enjoy full-stack development, working across the frontend and backend, and understanding how things work under the hood. I'm always curious to explore new technologies, improve my problem-solving skills, and turn ideas into practical solutions.</h3>
 
 
 
